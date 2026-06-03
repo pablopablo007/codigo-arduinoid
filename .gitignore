@@ -1,0 +1,7 @@
+# local settings / build outputs
+build/
+bin/
+.vscode/
+.idea/
+*.local
+.gemini/
